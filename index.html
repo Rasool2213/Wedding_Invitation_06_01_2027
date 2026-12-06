@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nikkah Invitation · Mohamed Rasool &amp; Nafreen</title>
+  <meta name="description" content="You are cordially invited to the Nikkah of M. Mohamed Rasool and H. Kadar Beevi @ Nafreen — Wednesday, 06 January 2027, AJK Thirumana Mahal, Koranadu, Mayiladuthurai.">
+  <meta name="theme-color" content="#081a47">
+  <meta property="og:title" content="Nikkah Invitation · Mohamed Rasool &amp; Nafreen">
+  <meta property="og:description" content="Wednesday, 06 January 2027 · Nikkah 11:30 AM · AJK Thirumana Mahal, Mayiladuthurai">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-locked">
+
+<!-- ============ SVG SPRITE (flowers, petals, ornaments) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a97f2c"/><stop offset=".45" stop-color="#f4e0a1"/><stop offset="1" stop-color="#b8903a"/>
+    </linearGradient>
+    <symbol id="flower" viewBox="-50 -50 100 100">
+      <g fill="currentColor">
+        <ellipse cx="0" cy="-25" rx="11" ry="22" opacity=".95"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(45)" opacity=".85"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(90)" opacity=".95"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(135)" opacity=".85"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(180)" opacity=".95"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(225)" opacity=".85"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(270)" opacity=".95"/>
+        <ellipse cx="0" cy="-25" rx="11" ry="22" transform="rotate(315)" opacity=".85"/>
+      </g>
+      <circle r="9" fill="#f4e0a1"/><circle r="4" fill="#b8903a"/>
+    </symbol>
+    <symbol id="petal" viewBox="0 0 40 60">
+      <path d="M20 2C34 16 38 38 20 58 2 38 6 16 20 2Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 40 80">
+      <path d="M20 2C38 24 38 56 20 78 2 56 2 24 20 2Z" fill="currentColor"/>
+      <path d="M20 8V74" stroke="rgba(255,255,255,.35)" stroke-width="1.2" fill="none"/>
+    </symbol>
+    <!-- a hanging spray of flowers for the corners -->
+    <symbol id="spray" viewBox="0 0 300 420">
+      <path d="M10 0C70 70 120 150 150 260S230 380 270 420" stroke="#d6b25e" stroke-width="2.4" fill="none" opacity=".8"/>
+      <g style="color:#3f6fd8"><use href="#leaf" x="40" y="60" width="34" height="68" transform="rotate(-40 57 94)"/><use href="#leaf" x="105" y="150" width="38" height="76" transform="rotate(30 124 188)"/><use href="#leaf" x="150" y="270" width="34" height="68" transform="rotate(-30 167 304)"/><use href="#leaf" x="205" y="340" width="30" height="60" transform="rotate(35 220 370)"/></g>
+      <g style="color:#8fb4ff"><use href="#flower" x="20" y="30" width="78" height="78"/><use href="#flower" x="118" y="196" width="92" height="92"/></g>
+      <g style="color:#f8f2e4"><use href="#flower" x="60" y="105" width="56" height="56"/><use href="#flower" x="190" y="300" width="64" height="64"/><use href="#flower" x="208" y="175" width="44" height="44"/></g>
+    </symbol>
+    <symbol id="orn" viewBox="0 0 240 24">
+      <path d="M0 12H92M148 12H240" stroke="url(#goldGrad)" stroke-width="1.2"/>
+      <path d="M120 2l7 10-7 10-7-10z" fill="url(#goldGrad)"/>
+      <circle cx="100" cy="12" r="2.4" fill="url(#goldGrad)"/><circle cx="140" cy="12" r="2.4" fill="url(#goldGrad)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ LOADER ============ -->
+<div id="loader" class="loader" role="status" aria-label="Loading invitation">
+  <div class="loader-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" pathLength="100"/></svg><span class="script">R<i>&amp;</i>K</span></div>
+  <p class="loader-text">Preparing your invitation</p>
+</div>
+
+<!-- ============ ENVELOPE INTRO ============ -->
+<section id="intro" class="intro" aria-label="Wedding invitation envelope">
+  <div class="sky-layer">
+    <div class="stars" data-stars></div>
+    <div class="sun-glow"></div>
+  </div>
+  <div class="intro-inner">
+    <p class="kicker rise-intro" style="--i:0">Bismillah · The Nikkah of</p>
+    <div class="env-scene rise-intro" style="--i:1">
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="env-card">
+          <svg class="card-orn" aria-hidden="true"><use href="#orn"/></svg>
+          <span class="card-small">Nikkah Invitation</span>
+          <span class="card-name script">M. Mohamed Rasool</span>
+          <span class="card-amp">weds</span>
+          <span class="card-name script">H. Kadar Beevi @ Nafreen</span>
+          <span class="card-date">06 · 01 · 2027</span>
+        </div>
+        <div class="env-left"></div><div class="env-right"></div><div class="env-bottom"></div>
+        <div class="env-flap"></div>
+        <div class="seal" aria-hidden="true"><span class="script">RK</span></div>
+      </div>
+    </div>
+    <h1 class="invited script rise-intro" style="--i:2">You’re Invited</h1>
+    <p class="intro-sub rise-intro" style="--i:3">to the marriage of M. Mohamed Rasool &amp; H. Kadar Beevi @ Nafreen</p>
+    <button id="openBtn" class="btn-open rise-intro" style="--i:4" type="button">
+      <span class="btn-shine"></span><i class="fa-solid fa-envelope-open-text"></i> Open Invitation
+    </button>
+  </div>
+</section>
+
+<!-- ============ GLOBAL LAYERS ============ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav-logo script" aria-label="Back to top">RK</a>
+  <nav class="nav-links" id="navLinks" aria-label="Sections">
+    <a href="#blessing">Invitation</a>
+    <a href="#couple">Families</a>
+    <a href="#event">Ceremony</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#venue">Venue</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+</header>
+
+<!-- ============ MUSIC BUTTON ============ -->
+<button id="musicBtn" class="music-btn" type="button" aria-label="Mute or unmute background music" title="Music">
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <i class="fa-solid fa-volume-high" id="musicIcon"></i>
+</button>
+
+<main id="main">
+
+<!-- ============ 1 · HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero-sky" data-parallax="0.15"></div>
+  <div class="stars" data-stars data-parallax="0.25"></div>
+  <svg class="moon" data-parallax="0.35" viewBox="0 0 120 120" aria-hidden="true">
+    <defs>
+      <mask id="crescent"><rect width="120" height="120" fill="#fff"/><circle cx="76" cy="46" r="40" fill="#000"/></mask>
+      <radialGradient id="moonGlow"><stop offset="0" stop-color="#f4e0a1" stop-opacity=".55"/><stop offset="1" stop-color="#f4e0a1" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle cx="52" cy="60" r="58" fill="url(#moonGlow)"/>
+    <circle cx="52" cy="60" r="40" fill="url(#goldGrad)" mask="url(#crescent)"/>
+    <path d="M92 28l3 7 7 1-5 5 1 8-6-4-7 4 1-8-5-5 7-1z" fill="#f4e0a1" transform="translate(-4 -6) scale(.9)"/>
+  </svg>
+  <div class="sun" data-parallax="0.1"></div>
+  <div class="clouds" data-parallax="0.2"><i></i><i></i><i></i></div>
+
+  <svg class="skyline" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#1a3270" opacity=".55">
+      <path d="M0 260V190h60v-20h30v20h80v-34h20v34h90v-24h40v24h120v-40h30v40h110v-20h50v20h140v-30h30v30h100v-24h60v24h120v-36h28v36h90v-20h60v20h130v-26h34v26h100V260z"/>
+    </g>
+    <g fill="#0a1b4d" opacity=".92">
+      <rect x="0" y="228" width="1440" height="32"/>
+      <!-- left mosque -->
+      <rect x="150" y="150" width="14" height="90"/><rect x="146" y="152" width="22" height="5"/><path d="M148 150l9-30 9 30z"/><circle cx="157" cy="116" r="3"/>
+      <path d="M190 232v-48a46 46 0 0 1 92 0v48z"/><rect x="186" y="232" width="100" height="10"/><rect x="236" y="120" width="2" height="22"/>
+      <rect x="306" y="150" width="14" height="90"/><rect x="302" y="152" width="22" height="5"/><path d="M304 150l9-30 9 30z"/><circle cx="313" cy="116" r="3"/>
+      <!-- centre grand mosque -->
+      <rect x="560" y="120" width="16" height="130"/><rect x="555" y="124" width="26" height="6"/><path d="M558 120l10-38 10 38z"/><circle cx="568" cy="78" r="3.5"/>
+      <rect x="864" y="120" width="16" height="130"/><rect x="859" y="124" width="26" height="6"/><path d="M862 120l10-38 10 38z"/><circle cx="872" cy="78" r="3.5"/>
+      <path d="M612 238v-84a108 108 0 0 1 216 0v84z"/><rect x="606" y="238" width="228" height="14"/>
+      <path d="M590 238v-40a22 22 0 0 1 44 0v40zM806 238v-40a22 22 0 0 1 44 0v40z"/>
+      <rect x="719" y="36" width="2.5" height="30"/><circle cx="720" cy="32" r="5"/>
+      <!-- right mosque -->
+      <rect x="1120" y="150" width="14" height="90"/><rect x="1116" y="152" width="22" height="5"/><path d="M1118 150l9-30 9 30z"/><circle cx="1127" cy="116" r="3"/>
+      <path d="M1160 232v-48a46 46 0 0 1 92 0v48z"/><rect x="1156" y="232" width="100" height="10"/>
+      <rect x="1276" y="150" width="14" height="90"/><rect x="1272" y="152" width="22" height="5"/><path d="M1274 150l9-30 9 30z"/><circle cx="1283" cy="116" r="3"/>
+    </g>
+    <!-- lit windows -->
+    <g fill="#ffd98a" opacity=".85"><rect x="714" y="196" width="12" height="26" rx="6"/><rect x="652" y="206" width="8" height="18" rx="4"/><rect x="780" y="206" width="8" height="18" rx="4"/><rect x="222" y="206" width="9" height="20" rx="4.5"/><rect x="1204" y="206" width="9" height="20" rx="4.5"/></g>
+  </svg>
+
+  <svg class="spray spray-l" aria-hidden="true"><use href="#spray"/></svg>
+  <svg class="spray spray-r" aria-hidden="true"><use href="#spray"/></svg>
+
+  <div class="hero-content">
+    <p class="arabic rise" style="--i:0" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+    <p class="tamil-title rise" style="--i:1" lang="ta">நிக்காஹ் (திருமண) அழைப்பிதழ்</p>
+    <p class="eyebrow rise" style="--i:2">Nikkah Invitation</p>
+
+    <h2 class="names rise" style="--i:3">
+      <span class="name gold-text script">M. Mohamed Rasool</span>
+      <span class="cred">B.Sc. (Camp : Ajman) Fresh to Home</span>
+      <span class="amp script">weds</span>
+      <span class="name gold-text script">H. Kadar Beevi <small>@ Nafreen</small></span>
+      <span class="cred">M.Sc.</span>
+    </h2>
+
+    <div class="date-line rise" style="--i:5">
+      <span>Wednesday</span><b>06 · 01 · 2027</b><span>10:30 – 11:30 AM</span>
+    </div>
+    <p class="hijri rise" style="--i:6">Hijri 1448, Rajab 28 &nbsp;·&nbsp; <span class="nw">AJK Thirumana Mahal, Koranadu, Mayiladuthurai</span></p>
+
+    <div class="countdown cd-hero rise" style="--i:7" data-countdown>
+      <div class="cd-box"><b data-unit="days">00</b><span>Days</span></div>
+      <div class="cd-box"><b data-unit="hours">00</b><span>Hours</span></div>
+      <div class="cd-box"><b data-unit="minutes">00</b><span>Minutes</span></div>
+      <div class="cd-box"><b data-unit="seconds">00</b><span>Seconds</span></div>
+    </div>
+  </div>
+  <a href="#blessing" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ============ 2 · BLESSING / INVITATION MESSAGE ============ -->
+<section id="blessing" class="sec sec-night">
+  <div class="wrap narrow center">
+    <svg class="orn reveal" aria-hidden="true"><use href="#orn"/></svg>
+    <p class="tamil-sm reveal" lang="ta">பிஸ்மில்லாஹிர் ரஹ்மானிர் ரஹீம்</p>
+    <h2 class="tamil-hand gold-text reveal" lang="ta">இனிய உறவினர்களும்… இதய நண்பர்களும்…</h2>
+
+    <p class="lead reveal">We cordially invite you to shower your blessing with your family &amp; friends on the happy occasion of the marriage of our beloved son</p>
+
+    <div class="pair reveal">
+      <span class="pair-name script gold-text">M. Mohamed Rasool</span>
+      <span class="pair-sub">B.Sc., (Camp : Ajman) Fresh to Home<br>(Marhum) S/o A.J. Mohamed Kasim – M. Noorjahan, Rajagiri</span>
+      <span class="pair-with">weds</span>
+      <span class="pair-name script gold-text">H. Kadar Beevi @ Nafreen</span>
+      <span class="pair-sub">M.Sc.<br>D/o S. Haja Moideen – H. Dowlath Begum, Mayiladuthurai</span>
+    </div>
+
+    <p class="message reveal">Nikkah on Wednesday, 06th January 2027, between 10:30 a.m. and 11:30 a.m. <em>(Hijri 1448, Rajab 28)</em></p>
+
+    <div class="dua reveal">
+      <p class="tamil-sm" lang="ta">நபி (ஸல்) அவர்கள் மணமக்களை வாழ்த்திய துஆ:</p>
+      <p class="arabic big" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+      <p class="tamil-sm dim" lang="ta">பொருள் : அல்லாஹ் உங்களுக்கு பரக்கத் செய்வானாக! நல்ல விஷயங்களில் உங்கள் இருவரையும் ஒன்று சேர்ப்பானாக!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · FAMILIES / COUPLE ============ -->
+<section id="couple" class="sec sec-ivory">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">The Families</span>
+      <h2 class="sec-title">Groom &amp; Bride</h2>
+      <p class="sec-tamil" lang="ta">மணமகன் &amp; மணமகள்</p>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+    </header>
+
+    <div class="couple-grid">
+      <article class="person reveal from-left">
+        <div class="monogram script">R</div>
+        <span class="role">The Groom · மணமகன்</span>
+        <h3 class="script">M. Mohamed Rasool</h3>
+        <p class="deg">B.Sc. &nbsp;(Camp : Ajman) Fresh to Home</p>
+        <p class="rel">Son of</p>
+        <p class="par"><b>(Late) A.J. Mohamed Kasim</b> &amp; <b>M. Noorjahan</b></p>
+        <div class="lineage" lang="ta">
+          <p>மர்ஹூம் P.A. அப்துல் ஜப்பார் – மர்ஹூமா A. ஜெஹருன் பீவி இவர்களின் மகன் வழிப்பேரனும்</p>
+          <p>ஜனாப். A.V. அப்துல் சத்தார் – ஹாஜிமா. A. ஹமீதுனிசா, ஜனாப். A.V. முகம்மது வரிப் – M. மாமுதா பீவி இவர்களின் மகள் வழிப்பேரனும்</p>
+          <p>மர்ஹூம் A.J. முகம்மது காசீம் – M. நூர்ஜஹான் இவர்களின் செல்வப்புதல்வனும் தீன்குலச்செல்வன்</p>
+        </div>
+      </article>
+
+      <div class="couple-heart reveal" aria-hidden="true"><i class="fa-solid fa-heart"></i></div>
+
+      <article class="person reveal from-right">
+        <div class="monogram script">K</div>
+        <span class="role">The Bride · மணமகள்</span>
+        <h3 class="script">H. Kadar Beevi <small>@ Nafreen</small></h3>
+        <p class="deg">M.Sc.</p>
+        <p class="rel">Daughter of</p>
+        <p class="par"><b>S. Haja Moideen</b> &amp; <b>H. Dowlath Begum</b></p>
+        <div class="lineage" lang="ta">
+          <p>மர்ஹூம் S. ஷேக் அலாவுதீன் – மர்ஹூமா S. பியாரிஜான், இவர்களின் மகன் வழிப்பேத்தியும்</p>
+          <p>மயிலாடுதுறை தைக்கால் தெரு, ஹாஜி. மர்ஹூம் S. சையத் தஸ்தகீர் – மர்ஹூமா S. ரமீஜா பீவி இவர்களின் மகள் வழிப்பேத்தியும்</p>
+          <p>மர்ஹூம் S. ஹாஜா மொய்தீன் – H. தௌலத் பேகம் இவர்களின் செல்வப்புதல்வியும் தீன்குலச்செல்வி</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 · EVENT DETAILS ============ -->
+<section id="event" class="sec sec-royal">
+  <div class="wrap">
+    <header class="sec-head light reveal">
+      <span class="sec-kicker">Insha Allah</span>
+      <h2 class="sec-title">The Nikkah Ceremony</h2>
+      <p class="sec-tamil" lang="ta">இன்ஷா அல்லாஹ் நிகழ இருப்பவை</p>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+    </header>
+
+    <div class="date-card reveal">
+      <div class="dc-left"><span>Wednesday</span><b>06</b><em>January</em><strong>2027</strong></div>
+      <div class="dc-right">
+        <p class="dc-hijri">Hijri 1448 · Rajab 28</p>
+        <p class="dc-tamil" lang="ta">மணநாள்: 06.01.2027 புதன்கிழமை</p>
+        <p class="dc-venue"><i class="fa-solid fa-mosque"></i> AJK Thirumana Mahal<br><small>Ganapathy Nagar, Koranadu, Mayiladuthurai</small></p>
+        <p class="dc-tamil" lang="ta">இடம் : AJK திருமண மஹால், கணபதி நகர், கொரநாடு, மயிலாடுதுறை.</p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="tl-time">11:00 AM</span>
+        <i class="tl-dot fa-solid fa-ring"></i>
+        <div class="tl-card"><h3>Garland Exchange</h3><p lang="ta">மலர் மாலை சூட்டுதல்</p></div>
+      </li>
+      <li class="reveal">
+        <span class="tl-time">11:30 AM</span>
+        <i class="tl-dot fa-solid fa-heart"></i>
+        <div class="tl-card"><h3>Nikkah</h3><p lang="ta">நிக்காஹ்</p><small>Mubarak time: 10:30 AM – 11:30 AM</small></div>
+      </li>
+      <li class="reveal">
+        <span class="tl-time">12:00 Noon</span>
+        <i class="tl-dot fa-solid fa-utensils"></i>
+        <div class="tl-card"><h3>Wedding Feast</h3><p lang="ta">உடன் விருந்து உபசரிப்பு</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 5 · COUNTDOWN ============ -->
+<section id="countdown" class="sec sec-night sec-cd">
+  <div class="wrap narrow center">
+    <span class="sec-kicker reveal">Save the Date</span>
+    <h2 class="sec-title reveal">Counting Down to Our Day</h2>
+    <div class="countdown cd-big reveal" data-countdown>
+      <div class="cd-box"><b data-unit="days">00</b><span>Days</span></div>
+      <div class="cd-box"><b data-unit="hours">00</b><span>Hours</span></div>
+      <div class="cd-box"><b data-unit="minutes">00</b><span>Minutes</span></div>
+      <div class="cd-box"><b data-unit="seconds">00</b><span>Seconds</span></div>
+    </div>
+    <p class="cd-done" id="cdDone" hidden>Alhamdulillah — the celebration has begun!</p>
+    <div class="btn-row reveal">
+      <a class="btn" id="calBtn" target="_blank" rel="noopener"><i class="fa-regular fa-calendar-plus"></i> Add to Google Calendar</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 · GALLERY ============ -->
+<section id="gallery" class="sec sec-navy">
+  <div class="wrap">
+    <header class="sec-head light reveal">
+      <span class="sec-kicker">Moments</span>
+      <h2 class="sec-title">Gallery</h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+    </header>
+
+    <div class="slideshow reveal" id="slideshow" aria-roledescription="carousel">
+      <div class="slides" id="slides"></div>
+      <button class="ss-nav prev" id="ssPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="ss-nav next" id="ssNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      <button class="ss-zoom" id="ssZoom" aria-label="View full screen"><i class="fa-solid fa-expand"></i></button>
+      <div class="ss-caption" id="ssCaption"></div>
+      <div class="ss-progress"><span id="ssBar"></span></div>
+    </div>
+    <div class="thumbs reveal" id="thumbs" role="tablist"></div>
+  </div>
+</section>
+
+<!-- ============ 7 · LOCATION ============ -->
+<section id="venue" class="sec sec-ivory">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">Venue</span>
+      <h2 class="sec-title">Find Us Here</h2>
+      <p class="sec-tamil" lang="ta">மணமிடம்</p>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+    </header>
+    <div class="venue-grid">
+      <div class="venue-info reveal from-left">
+        <i class="fa-solid fa-mosque big-icon"></i>
+        <h3>AJK Thirumana Mahal</h3>
+        <p>Ganapathy Nagar, Koranadu,<br>Mayiladuthurai.</p>
+        <ul>
+          <li><i class="fa-regular fa-calendar"></i> Wednesday, 06 January 2027</li>
+          <li><i class="fa-regular fa-clock"></i> Garland 11:00 AM · Nikkah 11:30 AM</li>
+          <li><i class="fa-solid fa-utensils"></i> Feast follows at 12:00 Noon</li>
+        </ul>
+        <div class="btn-row left">
+          <a class="btn dark" id="dirBtn" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+          <a class="btn ghost" id="mapBtn" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> Open in Maps</a>
+        </div>
+      </div>
+      <div class="map-frame reveal from-right">
+        <iframe id="mapFrame" title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 · SHARE ============ -->
+<section id="share" class="sec sec-night">
+  <div class="wrap narrow center">
+    <svg class="orn reveal" aria-hidden="true"><use href="#orn"/></svg>
+    <h2 class="sec-title reveal">Share the Joy</h2>
+    <p class="lead reveal">Invite your family and friends to join us on this blessed day.</p>
+    <div class="btn-row reveal">
+      <a class="btn wa" id="waBtn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Share on WhatsApp</a>
+      <button class="btn ghost-light" id="copyBtn" type="button"><i class="fa-regular fa-copy"></i> Copy Link</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap narrow center">
+    <div class="foot-mono script gold-text">RK</div>
+    <p class="foot-names script"><span>M. Mohamed Rasool</span><i>weds</i><span>H. Kadar Beevi @ Nafreen</span></p>
+    <p class="foot-date">06 · 01 · 2027 &nbsp;|&nbsp; Mayiladuthurai</p>
+    <div class="compliments">
+      <span>With best compliments from</span>
+      <b>Friends &amp; Relatives</b>
+    </div>
+    <p class="foot-small">Made with <i class="fa-solid fa-heart"></i> for a beautiful beginning</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav next" id="lbNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  <span class="lb-count" id="lbCount"></span>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
